@@ -1,0 +1,32 @@
+[gd_resource type="Environment" format=3]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_keg7m"]
+sky_top_color = Color(0.022, 0.042, 0.105, 1)
+sky_horizon_color = Color(0.072, 0.118, 0.22, 1)
+sky_curve = 0.22
+ground_bottom_color = Color(0.015, 0.022, 0.045, 1)
+ground_horizon_color = Color(0.055, 0.085, 0.155, 1)
+ground_curve = 0.18
+sun_angle_max = 20.0
+sun_curve = 0.09
+
+[sub_resource type="Sky" id="Sky_bbais"]
+sky_material = SubResource("ProceduralSkyMaterial_keg7m")
+radiance_size = 2
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_bbais")
+ambient_light_source = 2
+ambient_light_color = Color(0.21, 0.32, 0.54, 1)
+ambient_light_energy = 0.82
+reflected_light_source = 2
+tonemap_mode = 3
+tonemap_exposure = 1.08
+tonemap_white = 1.3
+fog_enabled = true
+fog_light_color = Color(0.085, 0.138, 0.255, 1)
+fog_light_energy = 0.7
+fog_density = 0.005
+fog_aerial_perspective = 0.35
+fog_sky_affect = 0.36

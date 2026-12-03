@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/weed_leaf_albedo.png" id="1_850ux"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/weed_leaf_ao.png" id="2_towuk"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/weed_leaf_normal.png" id="3_0kyua"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/weed_leaf_roughness.png" id="4_pfnhg"]
+
+[resource]
+cull_mode = 2
+albedo_color = Color(0.74, 0.88, 0.65, 1)
+albedo_texture = ExtResource("1_850ux")
+roughness = 0.76
+roughness_texture = ExtResource("4_pfnhg")
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("3_0kyua")
+ao_enabled = true
+ao_light_affect = 0.45
+ao_texture = ExtResource("2_towuk")
+backlight_enabled = true
+backlight = Color(0.12, 0.24, 0.08, 1)

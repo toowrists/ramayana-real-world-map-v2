@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_fern.tres" id="1_17ifm"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/fern_a.res" id="2_4dnar"]
+
+[node name="FernA" type="Node3D" unique_id=224299519]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1493221739]
+material_override = ExtResource("1_17ifm")
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 42.0
+visibility_range_end_margin = 6.0
+mesh = ExtResource("2_4dnar")

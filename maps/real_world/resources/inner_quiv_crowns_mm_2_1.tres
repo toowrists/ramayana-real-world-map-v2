@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/inner_quiver_mm_crown.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(37.405, -1.046, -15.233, 24.155, 13.091, 14.344)
+instance_count = 2
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(-0.04053, 0.04356, 1.02457, 58.06022, -0.03240, 0.82253, -0.03625, 1.04482, -1.02470, -0.04207, -0.03875, -4.38859, 1.21368, 0.04314, -0.02920, 40.90542, -0.03644, 1.03630, 0.01651, 0.95404, 0.02987, -0.01830, 1.21429, -11.73251)

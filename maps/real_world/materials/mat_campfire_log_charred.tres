@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/real_world/shaders/campfire_log.gdshader" id="1_rfd5t"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/deadwood_albedo.png" id="2_5hwep"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/deadwood_normal.png" id="3_a1j6m"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/deadwood_roughness.png" id="4_d5t7n"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_rfd5t")
+shader_parameter/wood_albedo = ExtResource("2_5hwep")
+shader_parameter/wood_normal = ExtResource("3_a1j6m")
+shader_parameter/wood_roughness = ExtResource("4_d5t7n")

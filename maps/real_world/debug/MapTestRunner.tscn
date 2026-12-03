@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://maps/real_world/RealWorld.tscn" id="1_realworld"]
+[ext_resource type="Script" path="res://maps/real_world/debug/map_test_runner.gd" id="2_runner_script"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_probe"]
+radius = 0.4
+height = 1.8
+
+[node name="MapTestRunner" type="Node3D"]
+script = ExtResource("2_runner_script")
+
+[node name="RealWorld" parent="." instance=ExtResource("1_realworld")]
+
+[node name="TempScaleProbe" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 11.5)
+collision_layer = 2
+collision_mask = 57
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TempScaleProbe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_probe")
+
+[node name="TempCamera" type="Camera3D" parent="TempScaleProbe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
+current = true
+fov = 72.0
+
+[node name="TopDownOverviewCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 180, 0)
+fov = 60.0
+
+[node name="ClearingsAngleCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.809017, 0.587785, 0, -0.587785, 0.809017, 0, 82, 108)
+fov = 56.0
+
+[node name="ForestGroundCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.766044, -0.086824, -0.637027, 0, 0.990866, -0.134851, 0.642788, 0.103299, 0.759047, -15, 2.3, 21)
+fov = 68.0
+
+[node name="WaterfallViewCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.74, -0.154, 0.654, 0, 0.973, 0.229, -0.672, -0.17, 0.72, -22, 11.5, -13)
+fov = 62.0
+
+[node name="TempleViewCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.942814, 0.110774, -0.314373, 0, 0.943161, 0.332337, 0.333318, -0.313332, 0.889226, 23.5, 11.4, -17)
+fov = 60.0
+
+[node name="TempleFrontCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.900688, 0.080126, -0.427014, 0, 0.982847, 0.184425, 0.434466, -0.166109, 0.885238, 24.2, 6, -24.2)
+fov = 62.0
+
+[node name="HutInteriorEntranceCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.999804, -0.003845, 0.019421, 0, 0.98096, 0.194211, -0.019798, -0.194173, 0.980767, 0, 3.55, 0.45)
+fov = 78.0
+
+[node name="HutInteriorAngleCamera" type="Camera3D" parent="."]
+transform = Transform3D(0.61408, -0.163242, 0.772177, 0, 0.978376, 0.206833, -0.789244, -0.127012, 0.600801, 3.22, 3.65, -0.1)
+fov = 80.0

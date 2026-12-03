@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/wood_hewn_albedo.png" id="1_tone0"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/wood_hewn_ao.png" id="2_0uj1d"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/wood_hewn_normal.png" id="3_itmkb"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/wood_hewn_roughness.png" id="4_ctw8v"]
+
+[resource]
+albedo_color = Color(0.95, 0.9, 0.84, 1)
+albedo_texture = ExtResource("1_tone0")
+roughness = 0.92
+roughness_texture = ExtResource("4_ctw8v")
+normal_enabled = true
+normal_scale = 1.35
+normal_texture = ExtResource("3_itmkb")
+ao_enabled = true
+ao_light_affect = 0.45
+ao_texture = ExtResource("2_0uj1d")
+uv1_scale = Vector3(1.5, 1.5, 1)

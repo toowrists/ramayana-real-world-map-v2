@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://maps/real_world/RealWorld.tscn" id="1_realworld"]
+[ext_resource type="Script" path="res://maps/real_world/debug/navigation_test_suite.gd" id="2_script"]
+
+[node name="NavigationTestSuite" type="Node3D"]
+script = ExtResource("2_script")
+
+[node name="RealWorld" parent="." instance=ExtResource("1_realworld")]
+
+[node name="TestNavAgent" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.5
+target_desired_distance = 0.5
+radius = 0.5
+height = 1.8

@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/real_world/shaders/pbr_mossy_stone.gdshader" id="1_i7h1d"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/moss_velvet_albedo.png" id="2_448cn"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/moss_velvet_normal.png" id="3_0ves7"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_albedo.png" id="4_1sxkg"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_ao.png" id="5_tkcws"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_normal.png" id="6_yot8w"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_roughness.png" id="7_g2d7j"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_i7h1d")
+shader_parameter/stone_albedo = ExtResource("4_1sxkg")
+shader_parameter/stone_normal = ExtResource("6_yot8w")
+shader_parameter/stone_roughness = ExtResource("7_g2d7j")
+shader_parameter/stone_ao = ExtResource("5_tkcws")
+shader_parameter/moss_albedo = ExtResource("2_448cn")
+shader_parameter/moss_normal = ExtResource("3_0ves7")
+shader_parameter/stone_tint = Color(1.05, 1, 0.92, 1)
+shader_parameter/moss_tint = Color(0.78, 0.88, 0.7, 1)
+shader_parameter/uv_scale = 1.6
+shader_parameter/moss_uv_scale = 2.5
+shader_parameter/moss_strength = 0.48
+shader_parameter/moss_threshold = 0.52
+shader_parameter/normal_depth = 1.15
+shader_parameter/use_vertex_color = 1.0
+shader_parameter/use_triplanar = 1.0

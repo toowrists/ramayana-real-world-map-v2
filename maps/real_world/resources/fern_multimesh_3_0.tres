@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/fern_a_mm.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(45.300, 0.237, -27.870, 2.400, 3.000, 2.400)
+instance_count = 1
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(-1.08920, 0.00000, -0.36214, 46.49979, 0.00000, 1.14783, 0.00000, 0.83662, 0.36214, 0.00000, -1.08920, -26.66960)

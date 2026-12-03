@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://maps/real_world/RealWorld.tscn" id="1_rw"]
+[ext_resource type="Script" path="res://maps/real_world/debug/performance_test_suite.gd" id="2_perf"]
+
+[node name="PerformanceTestSuite" type="Node3D"]
+script = ExtResource("2_perf")
+
+[node name="RealWorld" parent="." instance=ExtResource("1_rw")]
+
+[node name="BenchmarkCamera" type="Camera3D" parent="."]
+current = true
+fov = 70.0

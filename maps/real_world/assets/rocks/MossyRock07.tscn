@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_07.res" id="1_0hyl5"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_rock_mossy_a.tres" id="2_ovbw7"]
+[ext_resource type="Shape3D" path="res://maps/real_world/meshes/imported/rock_07_shape.res" id="3_3r8el"]
+
+[node name="MossyRock07" type="StaticBody3D" unique_id=1318691866]
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1566254702]
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 88.0
+visibility_range_end_margin = 6.0
+mesh = ExtResource("1_0hyl5")
+surface_material_override/0 = ExtResource("2_ovbw7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1681245224]
+shape = ExtResource("3_3r8el")

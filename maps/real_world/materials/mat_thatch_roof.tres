@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/thatch_straw_albedo.png" id="1_air80"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/thatch_straw_ao.png" id="2_lfwoq"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/thatch_straw_normal.png" id="3_1oj1c"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/thatch_straw_roughness.png" id="4_ehdn3"]
+
+[resource]
+albedo_color = Color(1.04, 0.96, 0.78, 1)
+albedo_texture = ExtResource("1_air80")
+roughness = 0.95
+roughness_texture = ExtResource("4_ehdn3")
+normal_enabled = true
+normal_scale = 1.45
+normal_texture = ExtResource("3_1oj1c")
+ao_enabled = true
+ao_light_affect = 0.42
+ao_texture = ExtResource("2_lfwoq")
+uv1_scale = Vector3(4.5, 3, 1)

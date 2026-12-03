@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/outer_glb_quiv_trunk.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(-112.733, -0.349, 52.701, 59.931, 16.946, 26.536)
+instance_count = 3
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(0.75273, 0.00000, -0.35778, -77.54933, 0.00000, 0.84591, 0.00000, 4.12650, 0.35778, 0.00000, 0.75273, 64.49743, -1.09597, 0.00000, 0.91570, -109.23303, 0.00000, 1.78140, 0.00000, 5.59667, -0.91570, 0.00000, -1.09597, 56.20076, -1.19873, 0.00000, -0.79514, -56.30159, 0.00000, 1.61843, 0.00000, 1.65062, 0.79514, 0.00000, -1.19873, 75.73711)

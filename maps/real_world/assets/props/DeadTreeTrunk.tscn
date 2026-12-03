@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/dead_tree_trunk.res" id="1_e2bp1"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_deadwood.tres" id="2_n3wlw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3a0lh"]
+size = Vector3(3.3, 0.65, 0.72)
+
+[node name="DeadTreeTrunk" type="StaticBody3D" unique_id=311526118]
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2126468536]
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 85.0
+visibility_range_end_margin = 6.0
+mesh = ExtResource("1_e2bp1")
+surface_material_override/0 = ExtResource("2_n3wlw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1364771336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
+shape = SubResource("BoxShape3D_3a0lh")

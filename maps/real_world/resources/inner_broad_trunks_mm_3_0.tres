@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/inner_broadleaf_mm_trunk.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(42.780, -1.173, -30.301, 7.000, 13.000, 7.000)
+instance_count = 1
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(-0.05462, -0.01541, 0.83302, 46.27953, 0.00848, 1.34785, 0.02548, 0.82717, -0.83314, 0.00627, -0.05451, -26.80115)

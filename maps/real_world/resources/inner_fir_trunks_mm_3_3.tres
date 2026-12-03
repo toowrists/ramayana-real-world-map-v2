@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/inner_fir_mm_trunk.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(28.164, -1.464, 23.750, 23.910, 13.633, 15.188)
+instance_count = 3
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(-0.93414, 0.00836, 0.03412, 31.66416, 0.00849, 0.88312, 0.01615, 0.60292, -0.03396, 0.01740, -0.93402, 35.43790, 0.90281, 0.07231, -0.43599, 48.57461, -0.04501, 0.82054, 0.04289, 1.16870, 0.43851, -0.02321, 0.90418, 27.24997, 0.94223, -0.00299, 0.41558, 41.63992, -0.01641, 0.87366, 0.04350, 0.53598, -0.41514, -0.05465, 0.94084, 32.07032)

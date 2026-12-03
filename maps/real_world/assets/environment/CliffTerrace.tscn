@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/cliff_terrace_mesh.res" id="1_mesh"]
+[ext_resource type="Shape3D" path="res://maps/real_world/meshes/cliff_terrace_shape.res" id="2_shape"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_terrain_vertex.tres" id="3_mat"]
+
+[node name="CliffTerrace" type="StaticBody3D"]
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_mesh")
+surface_material_override/0 = ExtResource("3_mat")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = ExtResource("2_shape")

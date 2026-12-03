@@ -1,0 +1,21 @@
+# Normalize line endings for Godot text resources and scripts
+* text=auto eol=lf
+
+*.gd text diff=python
+*.gdshader text
+*.tscn text
+*.tres text
+*.godot text
+*.cfg text
+*.md text
+*.json text
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.glb binary
+*.gltf binary
+*.res binary
+*.scn binary
+*.wav binary
+*.ogg binary

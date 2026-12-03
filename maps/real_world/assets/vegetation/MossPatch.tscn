@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_moss.tres" id="1_b2b7a"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/moss_patch.res" id="2_flmic"]
+
+[node name="MossPatch" type="Node3D" unique_id=1485095715]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1107202414]
+material_override = ExtResource("1_b2b7a")
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 34.0
+visibility_range_end_margin = 6.0
+mesh = ExtResource("2_flmic")

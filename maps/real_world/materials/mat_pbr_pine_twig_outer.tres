@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/pine_twig_albedo.png" id="1_gfdi4"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/pine_twig_roughness.png" id="2_lqf2l"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.36
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.86, 0.94, 0.84, 1)
+albedo_texture = ExtResource("1_gfdi4")
+roughness = 0.92
+roughness_texture = ExtResource("2_lqf2l")

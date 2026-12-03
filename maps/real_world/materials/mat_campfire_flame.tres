@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/real_world/shaders/campfire_flame.gdshader" id="1_5iqp6"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/particle_flame_wisp.png" id="2_gsmot"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_5iqp6")
+shader_parameter/flame_tex = ExtResource("2_gsmot")
+shader_parameter/flame_speed = 1.85
+shader_parameter/sway_amount = 0.085
+shader_parameter/intensity = 0.58

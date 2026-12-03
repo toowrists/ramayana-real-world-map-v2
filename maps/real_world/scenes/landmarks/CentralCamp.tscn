@@ -1,0 +1,1744 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_mud_floor.tres" id="1_mn4yr"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_wood_timber.tres" id="1_wood"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_hut_wall.tres" id="2_wall"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_mud_wall.tres" id="4_k7827"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_camp_mat.tres" id="4_mat"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_campfire_flame.tres" id="6_flame"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_wood_hewn.tres" id="6_k7827"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_tree_bark.tres" id="7_bark"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_deadwood.tres" id="7_n43xh"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_hut_thatch.tres" id="9_6i7tl"]
+[ext_resource type="Script" path="res://maps/real_world/scripts/torch_flicker.gd" id="10_flicker"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/hut_roof_thatch_mesh.res" id="10_nebpx"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/props/WoodenFence.tscn" id="11_fence"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_hut_thatch_fringe.tres" id="12_b4mlm"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_hut_floor.tres" id="12_floor"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_bamboo.tres" id="13_bamboo"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/hut_roof_thatch_strands.res" id="13_oq7rq"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_terracotta_chimney.tres" id="14_f7fjt"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_straw_woven.tres" id="14_straw"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_smoke_particle.tres" id="15_dcy1l"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_terracotta.tres" id="15_terracotta"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_cloth_indigo.tres" id="16_indigo"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_cloth_cream.tres" id="17_cream"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_campfire_embers.tres" id="18_4jsa7"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_banner_red.tres" id="18_crimson"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/hearth_ember_bed.res" id="19_lkuck"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_bamboo_rafters_mesh.res" id="20_rafter_mesh"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_chulha_hearth_mesh.res" id="21_chulha_mesh"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/hearth_flame_ribbons.res" id="22_3vs20"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_clay_pot_large_mesh.res" id="22_pot_lg"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_clay_pot_medium_mesh.res" id="23_pot_md"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_terracotta.tres" id="23_ykfit"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_clay_bowl_mesh.res" id="24_bowl"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_hanging_basket_mesh.res" id="25_basket"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_utensil_rack_mesh.res" id="26_utensils"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/hut_shelf_cabinet_mesh.res" id="27_shelf"]
+[ext_resource type="Script" path="res://maps/real_world/scripts/campfire_flicker.gd" id="35_xd3y6"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_campfire_stone_soot.tres" id="36_m72lb"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_08.res" id="37_jtf3w"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_09.res" id="38_iwlk6"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_12.res" id="39_lidav"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/campfire_ember_bed.res" id="40_qnmvu"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_campfire_log_charred.tres" id="41_sjgig"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/campfire_log.res" id="42_dl7bg"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/campfire_flame_ribbons.res" id="43_ronvs"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_flame_particle.tres" id="44_umtsv"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_spark_particle.tres" id="45_2hbyl"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_sanctuary"]
+top_radius = 7.6
+bottom_radius = 8.1
+height = 0.05
+radial_segments = 20
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sanctuary_ring"]
+albedo_color = Color(0.65, 0.72, 0.74, 1)
+roughness = 0.88
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor_main"]
+size = Vector3(7.6, 0.24, 6.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_floor_main"]
+size = Vector3(7.6, 0.24, 6.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_porch_slab"]
+size = Vector3(7.6, 0.24, 1.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_porch_slab"]
+size = Vector3(7.6, 0.24, 1.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ramp_vis"]
+size = Vector3(2.4, 0.24, 1.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ramp_col"]
+size = Vector3(2.4, 0.24, 1.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_back"]
+size = Vector3(7.6, 2.55, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_back"]
+size = Vector3(7.6, 2.55, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_right"]
+size = Vector3(0.3, 2.55, 6.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_right"]
+size = Vector3(0.34, 2.55, 6.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_left_b"]
+size = Vector3(0.3, 2.55, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_left_b"]
+size = Vector3(0.34, 2.55, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_left_f"]
+size = Vector3(0.3, 2.55, 2.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_left_f"]
+size = Vector3(0.34, 2.55, 2.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_win_low"]
+size = Vector3(0.3, 1.05, 1.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_win_low"]
+size = Vector3(0.34, 1.4, 1.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_win_top"]
+size = Vector3(0.3, 0.55, 1.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_win_bar_h"]
+size = Vector3(0.08, 0.07, 1.64)
+
+[sub_resource type="BoxMesh" id="BoxMesh_win_bar_v"]
+size = Vector3(0.06, 0.96, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall_front_side"]
+size = Vector3(2.75, 2.55, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wall_front_side"]
+size = Vector3(2.75, 2.55, 0.34)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_k7827"]
+top_radius = 0.1316
+bottom_radius = 0.1484
+height = 2.52
+radial_segments = 10
+rings = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lintel"]
+size = Vector3(2.4, 0.38, 0.38)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n43xh"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6i7tl"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nebpx"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b4mlm"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_oq7rq"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_f7fjt"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.6
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dcy1l"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.12
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_post_col"]
+height = 2.6
+radius = 0.14
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4jsa7"]
+top_radius = 0.1128
+bottom_radius = 0.1272
+height = 2.12
+radial_segments = 10
+rings = 2
+
+[sub_resource type="PrismMesh" id="PrismMesh_gable"]
+size = Vector3(7.4, 1.78, 0.26)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_lkuck"]
+top_radius = 0.1034
+bottom_radius = 0.1166
+height = 7.5
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3vs20"]
+top_radius = 0.1034
+bottom_radius = 0.1166
+height = 7.5
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ykfit"]
+top_radius = 0.1034
+bottom_radius = 0.1166
+height = 6.25
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xd3y6"]
+top_radius = 0.1034
+bottom_radius = 0.1166
+height = 6.25
+radial_segments = 10
+rings = 2
+
+[sub_resource type="BoxMesh" id="BoxMesh_m72lb"]
+size = Vector3(7.64, 0.42, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jtf3w"]
+size = Vector3(0.04, 0.42, 6.44)
+
+[sub_resource type="BoxMesh" id="BoxMesh_iwlk6"]
+size = Vector3(0.04, 0.42, 2.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lidav"]
+size = Vector3(0.04, 0.42, 2.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qnmvu"]
+size = Vector3(0.04, 0.42, 1.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sjgig"]
+size = Vector3(2.76, 0.42, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dl7bg"]
+size = Vector3(2.76, 0.42, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ronvs"]
+size = Vector3(0.92, 2.24, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_umtsv"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2hbyl"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ndfox"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0hveh"]
+size = Vector3(0.92, 2.24, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4084d"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kpcro"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ldjqb"]
+size = Vector3(0.88, 0.11, 0.1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cqm0w"]
+top_radius = 0.0987
+bottom_radius = 0.1113
+height = 7.36
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a5k30"]
+top_radius = 0.0564
+bottom_radius = 0.0636
+height = 0.68
+radial_segments = 10
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_70aaj"]
+top_radius = 0.0564
+bottom_radius = 0.0636
+height = 0.68
+radial_segments = 10
+rings = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_md8ke"]
+albedo_color = Color(1, 0.78, 0.36, 1)
+emission_enabled = true
+emission = Color(1, 0.65, 0.22, 1)
+emission_energy_multiplier = 2.2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gkf2x"]
+top_radius = 0.09
+bottom_radius = 0.11
+height = 0.24
+radial_segments = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_plaque_board"]
+size = Vector3(0.42, 0.52, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_plaque_trim"]
+size = Vector3(0.46, 0.06, 0.08)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_access_ring"]
+top_radius = 0.145
+bottom_radius = 0.155
+height = 0.04
+radial_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_access_gold"]
+albedo_color = Color(0.84, 0.66, 0.28, 1)
+roughness = 0.55
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_access_btn"]
+top_radius = 0.105
+bottom_radius = 0.115
+height = 0.06
+radial_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_access_button"]
+albedo_color = Color(0.14, 0.78, 0.82, 1)
+roughness = 0.45
+emission_enabled = true
+emission = Color(0.08, 0.42, 0.48, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_roof_col"]
+size = Vector3(9, 0.3, 8)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kqj4b"]
+top_radius = 0.27
+bottom_radius = 0.44
+height = 0.46
+radial_segments = 10
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_btve3"]
+top_radius = 0.21
+bottom_radius = 0.24
+height = 0.56
+radial_segments = 10
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nil1w"]
+top_radius = 0.05
+bottom_radius = 0.36
+height = 0.2
+radial_segments = 10
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n64w7"]
+top_radius = 0.025
+bottom_radius = 0.028
+height = 0.18
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4h62m"]
+top_radius = 0.025
+bottom_radius = 0.028
+height = 0.18
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_sade4"]
+top_radius = 0.025
+bottom_radius = 0.028
+height = 0.18
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1xlpl"]
+top_radius = 0.025
+bottom_radius = 0.028
+height = 0.18
+radial_segments = 6
+
+[sub_resource type="Gradient" id="Gradient_e3ssn"]
+offsets = PackedFloat32Array(0, 0.09, 0.45, 0.8, 1)
+colors = PackedColorArray(0.84, 0.8, 0.76, 0, 0.82, 0.78, 0.75, 0.4, 0.72, 0.76, 0.82, 0.28, 0.64, 0.7, 0.78, 0.14, 0.58, 0.64, 0.72, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_v343d"]
+gradient = SubResource("Gradient_e3ssn")
+
+[sub_resource type="Curve" id="Curve_bh60t"]
+_data = [Vector2(0, 0.55), 0.0, 0.0, 0, 0, Vector2(0.28, 1), 0.0, 0.0, 0, 0, Vector2(0.68, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_h27h2"]
+curve = SubResource("Curve_bh60t")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_o7uiv"]
+emission_shape = 1
+emission_sphere_radius = 0.11
+angle_min = -180.0
+angle_max = 180.0
+direction = Vector3(0.26, 1, -0.16)
+spread = 9.5
+initial_velocity_min = 0.44
+initial_velocity_max = 0.66
+angular_velocity_min = -14.0
+angular_velocity_max = 14.0
+gravity = Vector3(0.28, 0.14, -0.16)
+damping_min = 0.1
+damping_max = 0.2
+scale_min = 0.55
+scale_max = 0.76
+scale_curve = SubResource("CurveTexture_h27h2")
+color_ramp = SubResource("GradientTexture1D_v343d")
+turbulence_enabled = true
+turbulence_noise_strength = 0.4
+turbulence_noise_scale = 1.7
+turbulence_noise_speed = Vector3(0.16, 0.3, 0.12)
+turbulence_influence_min = 0.35
+turbulence_influence_max = 0.72
+
+[sub_resource type="QuadMesh" id="QuadMesh_ircqo"]
+material = ExtResource("15_dcy1l")
+size = Vector2(1.05, 0.88)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bed_base"]
+size = Vector3(1.28, 0.34, 2.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sleep_mat"]
+size = Vector3(1.18, 0.05, 1.98)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pillow"]
+size = Vector3(0.66, 0.14, 0.36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bed_col"]
+size = Vector3(1.3, 0.72, 2.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor_mat"]
+size = Vector3(1.55, 0.025, 0.98)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chulha_col"]
+size = Vector3(0.95, 0.6, 0.95)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_log_small"]
+top_radius = 0.07
+bottom_radius = 0.075
+height = 0.72
+radial_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_logs_col"]
+size = Vector3(0.75, 0.42, 0.52)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pots_col"]
+size = Vector3(1.15, 0.6, 1.15)
+
+[sub_resource type="BoxMesh" id="BoxMesh_plate"]
+size = Vector3(0.32, 0.03, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rolling_board"]
+size = Vector3(0.42, 0.05, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_folded_cloth"]
+size = Vector3(0.48, 0.11, 0.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_shelf_col"]
+size = Vector3(1.56, 2.1, 0.58)
+
+[sub_resource type="BoxMesh" id="BoxMesh_niche_back"]
+size = Vector3(0.55, 0.65, 0.16)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_diya"]
+top_radius = 0.09
+bottom_radius = 0.05
+height = 0.06
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_diya_flame"]
+top_radius = 0.01
+bottom_radius = 0.04
+height = 0.12
+radial_segments = 5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cloth_rod"]
+top_radius = 0.03
+bottom_radius = 0.03
+height = 1.45
+radial_segments = 6
+
+[sub_resource type="BoxMesh" id="BoxMesh_draped_towel"]
+size = Vector3(0.04, 0.75, 0.44)
+
+[sub_resource type="BoxMesh" id="BoxMesh_chest"]
+size = Vector3(0.92, 0.54, 0.58)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chest_col"]
+size = Vector3(0.94, 0.56, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_resting_mat"]
+size = Vector3(2.4, 0.05, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pot"]
+top_radius = 0.2
+bottom_radius = 0.28
+height = 0.55
+radial_segments = 7
+
+[sub_resource type="BoxMesh" id="BoxMesh_crate"]
+size = Vector3(0.75, 0.55, 0.6)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yulxc"]
+top_radius = 0.2256
+bottom_radius = 0.2544
+height = 2.08
+radial_segments = 10
+rings = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bench"]
+size = Vector3(2.15, 0.52, 0.52)
+
+[sub_resource type="Gradient" id="Gradient_ik6im"]
+offsets = PackedFloat32Array(0, 0.18, 0.65, 1)
+colors = PackedColorArray(1, 0.72, 0.16, 0, 0.98, 0.34, 0.04, 0.52, 0.86, 0.12, 0.02, 0.34, 0.55, 0.04, 0.01, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_oek83"]
+gradient = SubResource("Gradient_ik6im")
+
+[sub_resource type="Curve" id="Curve_it38b"]
+_data = [Vector2(0, 0.65), 0.0, 0.0, 0, 0, Vector2(0.35, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.15), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_uvl3e"]
+curve = SubResource("Curve_it38b")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pm0rd"]
+emission_shape = 1
+emission_sphere_radius = 0.16
+direction = Vector3(0, 1, 0)
+spread = 16.0
+initial_velocity_min = 0.65
+initial_velocity_max = 1.1
+gravity = Vector3(0.06, 0.55, -0.04)
+scale_min = 0.32
+scale_max = 0.52
+scale_curve = SubResource("CurveTexture_uvl3e")
+color_ramp = SubResource("GradientTexture1D_oek83")
+turbulence_enabled = true
+turbulence_noise_strength = 0.45
+turbulence_noise_scale = 3.5
+
+[sub_resource type="QuadMesh" id="QuadMesh_iaq0k"]
+material = ExtResource("44_umtsv")
+size = Vector2(0.45, 0.62)
+
+[sub_resource type="Gradient" id="Gradient_388d3"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(1, 0.85, 0.35, 1, 1, 0.38, 0.06, 0.9, 0.55, 0.1, 0.02, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_djngd"]
+gradient = SubResource("Gradient_388d3")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_nqhmh"]
+emission_shape = 1
+emission_sphere_radius = 0.22
+direction = Vector3(0.08, 1, -0.05)
+spread = 28.0
+initial_velocity_min = 0.7
+initial_velocity_max = 1.55
+gravity = Vector3(0.14, 0.2, -0.08)
+scale_min = 0.04
+scale_max = 0.085
+color_ramp = SubResource("GradientTexture1D_djngd")
+turbulence_enabled = true
+turbulence_noise_strength = 0.85
+turbulence_noise_scale = 3.2
+
+[sub_resource type="QuadMesh" id="QuadMesh_m1coq"]
+material = ExtResource("45_2hbyl")
+size = Vector2(0.5, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_oq3re"]
+offsets = PackedFloat32Array(0, 0.16, 1)
+colors = PackedColorArray(0.75, 0.65, 0.58, 0, 0.68, 0.66, 0.68, 0.24, 0.55, 0.58, 0.65, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_pdlvu"]
+gradient = SubResource("Gradient_oq3re")
+
+[sub_resource type="Curve" id="Curve_ld2rx"]
+_data = [Vector2(0, 0.5), 0.0, 0.0, 0, 0, Vector2(0.4, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_50qym"]
+curve = SubResource("Curve_ld2rx")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_j3err"]
+emission_shape = 1
+emission_sphere_radius = 0.14
+angle_min = -180.0
+angle_max = 180.0
+direction = Vector3(0.2, 1, -0.14)
+spread = 18.0
+initial_velocity_min = 0.52
+initial_velocity_max = 0.86
+gravity = Vector3(0.16, 0.14, -0.1)
+scale_min = 0.35
+scale_max = 0.55
+scale_curve = SubResource("CurveTexture_50qym")
+color_ramp = SubResource("GradientTexture1D_pdlvu")
+turbulence_enabled = true
+turbulence_noise_strength = 0.38
+turbulence_noise_scale = 2.6
+
+[sub_resource type="QuadMesh" id="QuadMesh_0663v"]
+material = ExtResource("15_dcy1l")
+size = Vector2(0.85, 0.85)
+
+[node name="CentralCamp" type="Node3D" unique_id=53281272]
+
+[node name="CampSanctuaryRing" type="MeshInstance3D" parent="." unique_id=443318193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_sanctuary")
+surface_material_override/0 = SubResource("StandardMaterial3D_sanctuary_ring")
+
+[node name="Hut" type="Node3D" parent="." unique_id=53581627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.6)
+
+[node name="HutWalkableFloor" type="StaticBody3D" parent="Hut" unique_id=854959175]
+collision_mask = 0
+
+[node name="FloorSlab" type="MeshInstance3D" parent="Hut/HutWalkableFloor" unique_id=2047820474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+material_override = ExtResource("1_mn4yr")
+mesh = SubResource("BoxMesh_floor_main")
+surface_material_override/0 = ExtResource("12_floor")
+
+[node name="FloorCol" type="CollisionShape3D" parent="Hut/HutWalkableFloor" unique_id=283785012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+shape = SubResource("BoxShape3D_floor_main")
+
+[node name="FrontPorchSlab" type="MeshInstance3D" parent="Hut/HutWalkableFloor" unique_id=787437857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 3.85)
+material_override = ExtResource("1_mn4yr")
+mesh = SubResource("BoxMesh_porch_slab")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="FrontPorchCol" type="CollisionShape3D" parent="Hut/HutWalkableFloor" unique_id=1323427144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 3.85)
+shape = SubResource("BoxShape3D_porch_slab")
+
+[node name="FrontThresholdRampMesh" type="MeshInstance3D" parent="Hut/HutWalkableFloor" unique_id=1438621326]
+transform = Transform3D(1, 0, 0, 0, 0.9781, -0.2079, 0, 0.2079, 0.9781, 0, 0.02, 4.98)
+material_override = ExtResource("1_mn4yr")
+mesh = SubResource("BoxMesh_ramp_vis")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="FrontThresholdRampCol" type="CollisionShape3D" parent="Hut/HutWalkableFloor" unique_id=790474555]
+transform = Transform3D(1, 0, 0, 0, 0.9781, -0.2079, 0, 0.2079, 0.9781, 0, 0.02, 4.98)
+shape = SubResource("BoxShape3D_ramp_col")
+
+[node name="HutWallsAndBeams" type="StaticBody3D" parent="Hut" unique_id=18530870]
+collision_layer = 8
+collision_mask = 0
+
+[node name="BackWall" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1704425367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.515, -3.05)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_back")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="BackWallCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=912537426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.515, -3.05)
+shape = SubResource("BoxShape3D_wall_back")
+
+[node name="RightWall" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=540987557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.65, 1.515, 0)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_right")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="RightWallCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=1123958453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.65, 1.515, 0)
+shape = SubResource("BoxShape3D_wall_right")
+
+[node name="LeftWallBack" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=621088077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.515, -2.2)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_left_b")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="LeftWallBackCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=1385245298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.515, -2.2)
+shape = SubResource("BoxShape3D_wall_left_b")
+
+[node name="LeftWallFront" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1154963469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.515, 1.8)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_left_f")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="LeftWallFrontCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=1443628674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.515, 1.8)
+shape = SubResource("BoxShape3D_wall_left_f")
+
+[node name="LeftWallWinLow" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=659999794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 0.765, -0.4)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_win_low")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="LeftWallWinCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=187314622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 0.95, -0.4)
+shape = SubResource("BoxShape3D_wall_win_low")
+
+[node name="LeftWallWinTop" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1089979135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 2.515, -0.4)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_win_top")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="WindowFrameBarT" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=21080602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 2.24, -0.4)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_h")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowFrameBarB" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=252506103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.3, -0.4)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_h")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowBarMid" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1718479005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.77, -0.4)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_h")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowBarV1" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=2076475725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.77, -0.95)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_v")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowBarV2" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=237451072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.77, -0.58)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_v")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowBarV3" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1059949628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.77, -0.22)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_v")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="WindowBarV4" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1218034565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.77, 0.15)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_win_bar_v")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="FrontWallLeft" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=471504809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.425, 1.515, 3.05)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_front_side")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="FrontWallLeftCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=1479383332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.425, 1.515, 3.05)
+shape = SubResource("BoxShape3D_wall_front_side")
+
+[node name="FrontWallRight" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=34543291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.425, 1.515, 3.05)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("BoxMesh_wall_front_side")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="FrontWallRightCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=381535422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.425, 1.515, 3.05)
+shape = SubResource("BoxShape3D_wall_front_side")
+
+[node name="DoorLintel" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=236001452]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 2.68, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_k7827")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="DoorLintelCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=755620133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.68, 3.05)
+shape = SubResource("BoxShape3D_lintel")
+
+[node name="CornerPostFL" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1926658643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.52, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_n43xh")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="CornerPostFR" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=449097244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.65, 1.52, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_6i7tl")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="CornerPostBL" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1804932229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.65, 1.52, -3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_nebpx")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="CornerPostBR" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=77241440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.65, 1.52, -3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_b4mlm")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="DoorJambL" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=644723850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.06, 1.52, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_oq7rq")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="DoorJambR" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1610519476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.06, 1.52, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_f7fjt")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="PorchPostL" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1005151272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.45, 1.28, 4.02)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_dcy1l")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="PorchPostLCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=570695369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.45, 1.52, 4.25)
+shape = SubResource("CylinderShape3D_post_col")
+
+[node name="PorchPostR" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=705532029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.45, 1.28, 4.02)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_4jsa7")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="PorchPostRCol" type="CollisionShape3D" parent="Hut/HutWallsAndBeams" unique_id=1337951552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.45, 1.52, 4.25)
+shape = SubResource("CylinderShape3D_post_col")
+
+[node name="GableWallLeft" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1324494647]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -3.65, 3.62, 0)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("PrismMesh_gable")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="GableWallRight" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1845746985]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.65, 3.62, 0)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("PrismMesh_gable")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="BackWallTopBeam" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=562199131]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 2.75, -3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_lkuck")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="FrontWallTopBeam" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1134413316]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 2.75, 3.05)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_3vs20")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="LeftWallTopBeam" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1572748513]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -3.65, 2.75, 0)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_ykfit")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="RightWallTopBeam" type="MeshInstance3D" parent="Hut/HutWallsAndBeams" unique_id=1898432399]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.65, 2.75, 0)
+material_override = ExtResource("6_k7827")
+mesh = SubResource("CylinderMesh_xd3y6")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="HutArtDetails" type="Node3D" parent="Hut/HutWallsAndBeams" unique_id=1374860964]
+
+[node name="MudDado_0" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1345948057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -3.21)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_m72lb")
+
+[node name="MudDado_1" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=842213487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.81, 0.44, 0)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_jtf3w")
+
+[node name="MudDado_2" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=639079233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.81, 0.44, -2.2)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_iwlk6")
+
+[node name="MudDado_3" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1180798004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.81, 0.44, 1.8)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_lidav")
+
+[node name="MudDado_4" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1807827133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.81, 0.44, -0.4)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_qnmvu")
+
+[node name="MudDado_5" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=2036312093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.43, 0.44, 3.21)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_sjgig")
+
+[node name="MudDado_6" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=900891142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.43, 0.44, 3.21)
+material_override = ExtResource("1_mn4yr")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_dl7bg")
+
+[node name="DoorShutter_L" type="Node3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1310177926]
+transform = Transform3D(-0.6512296, 0, -0.75888073, 0, 1, 0, 0.75888073, 0, -0.6512296, -1.06, 1.46, 3.16)
+
+[node name="LeafMesh" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_L" unique_id=1797475031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 0, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_ronvs")
+
+[node name="Brace_2" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_L" unique_id=2025763024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, -0.72, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_umtsv")
+
+[node name="Brace_10" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_L" unique_id=1469368733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 0, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_2hbyl")
+
+[node name="Brace_17" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_L" unique_id=744420309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 0.72, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_ndfox")
+
+[node name="DoorShutter_R" type="Node3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=366776189]
+transform = Transform3D(-0.6512296, 0, 0.75888073, 0, 1, 0, -0.75888073, 0, -0.6512296, 1.06, 1.46, 3.16)
+
+[node name="LeafMesh" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_R" unique_id=2040517566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_0hveh")
+
+[node name="Brace_2" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_R" unique_id=1390578602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, -0.72, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_4084d")
+
+[node name="Brace_10" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_R" unique_id=1371790495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_kpcro")
+
+[node name="Brace_17" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails/DoorShutter_R" unique_id=1014802223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0.72, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_ldjqb")
+
+[node name="PorchHeaderBeam" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1737211487]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 2.3, 4.02)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_cqm0w")
+
+[node name="PorchBrace_L" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1083762845]
+transform = Transform3D(0.71091354, 0.7032794, 0, -0.7032794, 0.71091354, 0, 0, 0, 1, -3.23, 2.08, 4.02)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_a5k30")
+
+[node name="PorchBrace_R" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=1110883389]
+transform = Transform3D(0.71091354, -0.7032794, 0, 0.7032794, 0.71091354, 0, 0, 0, 1, 3.23, 2.08, 4.02)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_70aaj")
+
+[node name="PorchLanternMesh" type="MeshInstance3D" parent="Hut/HutWallsAndBeams/HutArtDetails" unique_id=21911512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.34, 3.55)
+material_override = SubResource("StandardMaterial3D_md8ke")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_gkf2x")
+
+[node name="HutInteriorAccessPoint" type="Marker3D" parent="Hut" unique_id=385398789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52, 1.45, 2.82)
+
+[node name="AccessPlaque" type="Node3D" parent="Hut/HutInteriorAccessPoint" unique_id=645398906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.06)
+
+[node name="WoodenBoard" type="MeshInstance3D" parent="Hut/HutInteriorAccessPoint/AccessPlaque" unique_id=263268033]
+mesh = SubResource("BoxMesh_plaque_board")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="TrimTop" type="MeshInstance3D" parent="Hut/HutInteriorAccessPoint/AccessPlaque" unique_id=1227623124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.01)
+mesh = SubResource("BoxMesh_plaque_trim")
+surface_material_override/0 = ExtResource("13_bamboo")
+
+[node name="TrimBottom" type="MeshInstance3D" parent="Hut/HutInteriorAccessPoint/AccessPlaque" unique_id=1422378024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, -0.01)
+mesh = SubResource("BoxMesh_plaque_trim")
+surface_material_override/0 = ExtResource("13_bamboo")
+
+[node name="GoldBezel" type="MeshInstance3D" parent="Hut/HutInteriorAccessPoint/AccessPlaque" unique_id=1442911667]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, -0.03)
+mesh = SubResource("CylinderMesh_access_ring")
+surface_material_override/0 = SubResource("StandardMaterial3D_access_gold")
+
+[node name="InteractButton" type="MeshInstance3D" parent="Hut/HutInteriorAccessPoint/AccessPlaque" unique_id=1926601462]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, -0.05)
+mesh = SubResource("CylinderMesh_access_btn")
+surface_material_override/0 = SubResource("StandardMaterial3D_access_button")
+
+[node name="HutRoof" type="StaticBody3D" parent="Hut" unique_id=391311943]
+collision_layer = 8
+collision_mask = 0
+
+[node name="ThatchRoofMesh" type="MeshInstance3D" parent="Hut/HutRoof" unique_id=2101967889]
+material_override = ExtResource("9_6i7tl")
+mesh = ExtResource("10_nebpx")
+surface_material_override/0 = ExtResource("9_6i7tl")
+
+[node name="BambooRaftersMesh" type="MeshInstance3D" parent="Hut/HutRoof" unique_id=2002893404]
+material_override = ExtResource("6_k7827")
+mesh = ExtResource("20_rafter_mesh")
+surface_material_override/0 = ExtResource("13_bamboo")
+
+[node name="RoofOverheadCol" type="CollisionShape3D" parent="Hut/HutRoof" unique_id=836460665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.15, 0)
+shape = SubResource("BoxShape3D_roof_col")
+
+[node name="ThatchStrandsMesh" type="MeshInstance3D" parent="Hut/HutRoof" unique_id=588913176]
+material_override = ExtResource("12_b4mlm")
+cast_shadow = 0
+mesh = ExtResource("13_oq7rq")
+
+[node name="Chimney" type="Node3D" parent="Hut/HutRoof" unique_id=593546804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 3.92, 1.35)
+
+[node name="MudCollar" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=1152055412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+material_override = ExtResource("4_k7827")
+mesh = SubResource("CylinderMesh_kqj4b")
+
+[node name="TerracottaPipe" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=778709878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.58, 0)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_btve3")
+
+[node name="RainHoodCap" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=2043737308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.04, 0)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_nil1w")
+
+[node name="CapPeg_0" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=53367839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15658037, 0.9, 0.06620112)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_n64w7")
+
+[node name="CapPeg_1" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=723651691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06620112, 0.9, 0.15658037)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_4h62m")
+
+[node name="CapPeg_2" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=598049165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15658037, 0.9, -0.06620112)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_sade4")
+
+[node name="CapPeg_3" type="MeshInstance3D" parent="Hut/HutRoof/Chimney" unique_id=2078809007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06620112, 0.9, -0.15658037)
+material_override = ExtResource("14_f7fjt")
+mesh = SubResource("CylinderMesh_1xlpl")
+
+[node name="HutChimneySmoke" type="GPUParticles3D" parent="Hut/HutRoof" unique_id=1866392958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 4.78, 1.35)
+cast_shadow = 0
+custom_aabb = AABB(-4, -1, -4, 12, 10, 12)
+visibility_range_end = 135.0
+amount = 38
+lifetime = 5.6
+preprocess = 6.0
+randomness = 0.4
+process_material = SubResource("ParticleProcessMaterial_o7uiv")
+draw_pass_1 = SubResource("QuadMesh_ircqo")
+
+[node name="HutInteriorProps" type="Node3D" parent="Hut" unique_id=1892432661]
+
+[node name="BedPlatformL" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=754874760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0.24, -1.72)
+collision_layer = 8
+collision_mask = 0
+
+[node name="Base" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformL" unique_id=1633466451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_bed_base")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="StrawMat" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformL" unique_id=1630135552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.365, 0)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_sleep_mat")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="Pillow" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformL" unique_id=1498119313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -0.72)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_pillow")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/BedPlatformL" unique_id=1598487443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+shape = SubResource("BoxShape3D_bed_col")
+
+[node name="BedPlatformR" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=2015185379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.24, -1.72)
+collision_layer = 8
+collision_mask = 0
+
+[node name="Base" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformR" unique_id=1086259787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_bed_base")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="StrawMat" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformR" unique_id=1890556501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.365, 0)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_sleep_mat")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="Pillow" type="MeshInstance3D" parent="Hut/HutInteriorProps/BedPlatformR" unique_id=935619983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -0.72)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_pillow")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/BedPlatformR" unique_id=2106805977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0)
+shape = SubResource("BoxShape3D_bed_col")
+
+[node name="FloorMat_01" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1991471347]
+transform = Transform3D(0.9848, 0, 0.1736, 0, 1, 0, -0.1736, 0, 0.9848, 0.05, 0.252, 0.35)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = SubResource("BoxMesh_floor_mat")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="FloorMat_02" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=913073501]
+transform = Transform3D(0.9397, 0, -0.342, 0, 1, 0, 0.342, 0, 0.9397, 1.35, 0.252, 1.15)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = SubResource("BoxMesh_floor_mat")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="FloorMat_03" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=899397908]
+transform = Transform3D(0.9397, 0, 0.342, 0, 1, 0, -0.342, 0, 0.9397, -0.85, 0.252, 1.55)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = SubResource("BoxMesh_floor_mat")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="CookingHearth" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=1420668582]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -2.75, 0.24, 1.25)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ChulhaMesh" type="MeshInstance3D" parent="Hut/HutInteriorProps/CookingHearth" unique_id=314708106]
+material_override = ExtResource("4_k7827")
+cast_shadow = 0
+mesh = ExtResource("21_chulha_mesh")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="Embers" type="MeshInstance3D" parent="Hut/HutInteriorProps/CookingHearth" unique_id=2014575202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, 0.05)
+material_override = ExtResource("18_4jsa7")
+cast_shadow = 0
+mesh = ExtResource("19_lkuck")
+surface_material_override/0 = ExtResource("6_flame")
+
+[node name="HearthLight" type="OmniLight3D" parent="Hut/HutInteriorProps/CookingHearth" unique_id=1158259409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.55, 0.15)
+light_color = Color(1, 0.56, 0.2, 1)
+light_energy = 1.25
+distance_fade_enabled = true
+distance_fade_begin = 34.0
+omni_range = 6.2
+omni_attenuation = 1.4
+script = ExtResource("10_flicker")
+base_energy = 1.1
+flicker_amplitude = 0.16
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/CookingHearth" unique_id=611485097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_chulha_col")
+
+[node name="HearthFlame" type="MeshInstance3D" parent="Hut/HutInteriorProps/CookingHearth" unique_id=1016017460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0.05)
+material_override = ExtResource("6_flame")
+cast_shadow = 0
+mesh = ExtResource("22_3vs20")
+
+[node name="StackedFirewood" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=832349975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.95, 0.24, 2.35)
+collision_layer = 8
+collision_mask = 0
+
+[node name="Log1" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=991192110]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.07, -0.14)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Log2" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=1541277490]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.07, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Log3" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=2093119132]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.07, 0.14)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Log4" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=777634672]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.19, -0.07)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Log5" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=855550259]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.19, 0.07)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Log6" type="MeshInstance3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=2025500217]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.31, 0)
+material_override = ExtResource("7_n43xh")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_log_small")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/StackedFirewood" unique_id=49200394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_logs_col")
+
+[node name="ClayPotHearth1" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=346707197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.95, 0.24, 0.35)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("22_pot_lg")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ClayPotHearth2" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1945891643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.42, 0.24, 0.15)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("23_pot_md")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ClayPotHearth3" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1492168240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.05, 0.24, -0.35)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("23_pot_md")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ClayPotClusterCol" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=209983002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.78, 0.24, 0)
+collision_layer = 8
+collision_mask = 0
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/ClayPotClusterCol" unique_id=1503533468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_pots_col")
+
+[node name="ClayBowl1" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1583499664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.15, 0.24, 1.85)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = ExtResource("24_bowl")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ClayBowl2" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1259457356]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -1.85, 0.24, 2.08)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = ExtResource("24_bowl")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ClayPlate1" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=243641569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35, 0.255, 2.45)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = SubResource("BoxMesh_plate")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="RollingBoard" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1008767371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.02, 0.265, 1.15)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = SubResource("BoxMesh_rolling_board")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="UtensilRack" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1241452226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.46, 1.72, 1.15)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+visibility_range_end = 45.0
+visibility_range_end_margin = 5.0
+mesh = ExtResource("26_utensils")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="MudShelfCabinet" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=525465874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.15, 0.24, -2.56)
+collision_layer = 8
+collision_mask = 0
+
+[node name="CabinetMesh" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=1076181928]
+material_override = ExtResource("4_k7827")
+cast_shadow = 0
+mesh = ExtResource("27_shelf")
+surface_material_override/0 = ExtResource("2_wall")
+
+[node name="ShelfPotTopA" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=1588636208]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -0.35, 1.49, 0.04)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("22_pot_lg")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="ShelfPotTopB" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=1719851766]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0.25, 1.49, 0.06)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("23_pot_md")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="FoldedClothA" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=179507042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.86, 0.04)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_folded_cloth")
+surface_material_override/0 = ExtResource("18_crimson")
+
+[node name="FoldedClothB" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=1989790146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32, 0.97, 0.04)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_folded_cloth")
+surface_material_override/0 = ExtResource("17_cream")
+
+[node name="FoldedClothC" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=1748738066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 0.86, 0.04)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_folded_cloth")
+surface_material_override/0 = ExtResource("16_indigo")
+
+[node name="FoldedClothD" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=448825678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 0.97, 0.04)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_folded_cloth")
+surface_material_override/0 = ExtResource("18_crimson")
+
+[node name="ShelfJarBottom" type="MeshInstance3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=404161517]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, -0.2, 0.16, 0.04)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = ExtResource("22_pot_lg")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/MudShelfCabinet" unique_id=931167314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0.04)
+shape = SubResource("BoxShape3D_shelf_col")
+
+[node name="HangingBasket1" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=1696618424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 2.25, -2.25)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+mesh = ExtResource("25_basket")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="HangingBasket2" type="MeshInstance3D" parent="Hut/HutInteriorProps" unique_id=854991636]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -2.35, 2.38, -2.55)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+mesh = ExtResource("25_basket")
+surface_material_override/0 = ExtResource("14_straw")
+
+[node name="DiyaWallNiche" type="Node3D" parent="Hut/HutInteriorProps" unique_id=966975834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92, 1.38, -2.85)
+
+[node name="NicheFrame" type="MeshInstance3D" parent="Hut/HutInteriorProps/DiyaWallNiche" unique_id=1718482920]
+material_override = ExtResource("4_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_niche_back")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="DiyaLamp" type="MeshInstance3D" parent="Hut/HutInteriorProps/DiyaWallNiche" unique_id=118186208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22, 0.08)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_diya")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="DiyaFlame" type="MeshInstance3D" parent="Hut/HutInteriorProps/DiyaWallNiche" unique_id=168386820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0.08)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_diya_flame")
+surface_material_override/0 = ExtResource("6_flame")
+
+[node name="DiyaLight" type="OmniLight3D" parent="Hut/HutInteriorProps/DiyaWallNiche" unique_id=1785087419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0.45)
+light_color = Color(1, 0.7, 0.35, 1)
+light_energy = 1.35
+distance_fade_enabled = true
+distance_fade_begin = 34.0
+omni_range = 7.8
+omni_attenuation = 1.25
+script = ExtResource("10_flicker")
+base_energy = 1.65
+flicker_amplitude = 0.12
+
+[node name="ClothHangingRail" type="Node3D" parent="Hut/HutInteriorProps" unique_id=1904451940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.36, 1.65, -0.3)
+
+[node name="BambooBar" type="MeshInstance3D" parent="Hut/HutInteriorProps/ClothHangingRail" unique_id=1623961839]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_cloth_rod")
+surface_material_override/0 = ExtResource("13_bamboo")
+
+[node name="TowelCream" type="MeshInstance3D" parent="Hut/HutInteriorProps/ClothHangingRail" unique_id=1197510149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02, -0.38, -0.25)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_draped_towel")
+surface_material_override/0 = ExtResource("17_cream")
+
+[node name="TowelCrimson" type="MeshInstance3D" parent="Hut/HutInteriorProps/ClothHangingRail" unique_id=1692505167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02, -0.38, 0.28)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_draped_towel")
+surface_material_override/0 = ExtResource("18_crimson")
+
+[node name="StorageChest" type="StaticBody3D" parent="Hut/HutInteriorProps" unique_id=266347920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 0.24, 2.05)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ChestMesh" type="MeshInstance3D" parent="Hut/HutInteriorProps/StorageChest" unique_id=1275920537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27, 0)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_chest")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="Col" type="CollisionShape3D" parent="Hut/HutInteriorProps/StorageChest" unique_id=1004659318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
+shape = SubResource("BoxShape3D_chest_col")
+
+[node name="PorchProps" type="Node3D" parent="Hut" unique_id=1621418792]
+
+[node name="RestingMat" type="MeshInstance3D" parent="Hut/PorchProps" unique_id=1273364279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 0.26, 3.65)
+material_override = ExtResource("9_6i7tl")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_resting_mat")
+surface_material_override/0 = ExtResource("4_mat")
+
+[node name="WaterPotA" type="MeshInstance3D" parent="Hut/PorchProps" unique_id=272800234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.5, 3.65)
+material_override = ExtResource("23_ykfit")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_pot")
+surface_material_override/0 = ExtResource("15_terracotta")
+
+[node name="SupplyCrate" type="MeshInstance3D" parent="Hut/PorchProps" unique_id=981680685]
+transform = Transform3D(0.9659, 0, -0.2588, 0, 1, 0, 0.2588, 0, 0.9659, 2.9, 0.5, 3.55)
+material_override = ExtResource("6_k7827")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_crate")
+surface_material_override/0 = ExtResource("1_wood")
+
+[node name="PorchLanternLight" type="OmniLight3D" parent="Hut/PorchProps" unique_id=1669448188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 3.5)
+light_color = Color(1, 0.74, 0.42, 1)
+light_energy = 1.15
+distance_fade_enabled = true
+distance_fade_begin = 34.0
+omni_range = 6.5
+omni_attenuation = 1.4
+
+[node name="CampfireSite" type="Node3D" parent="." unique_id=1709126430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0, 4.6)
+
+[node name="CampfireLight" type="OmniLight3D" parent="CampfireSite" unique_id=2056123769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+light_color = Color(1, 0.56, 0.22, 1)
+light_energy = 1.9
+distance_fade_enabled = true
+distance_fade_begin = 34.0
+omni_range = 15.0
+omni_attenuation = 1.35
+script = ExtResource("35_xd3y6")
+ember_fill_path = NodePath("../EmberFillLight")
+
+[node name="LogBenchSouth" type="StaticBody3D" parent="CampfireSite" unique_id=499622450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 1.55)
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CampfireSite/LogBenchSouth" unique_id=1884116129]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
+material_override = ExtResource("7_n43xh")
+mesh = SubResource("CylinderMesh_yulxc")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CampfireSite/LogBenchSouth" unique_id=252809006]
+shape = SubResource("BoxShape3D_bench")
+
+[node name="LogBenchEast" type="StaticBody3D" parent="CampfireSite" unique_id=274375015]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.65, 0.24, 0)
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CampfireSite/LogBenchEast" unique_id=1591208055]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
+material_override = ExtResource("7_n43xh")
+mesh = SubResource("CylinderMesh_yulxc")
+surface_material_override/0 = ExtResource("7_bark")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CampfireSite/LogBenchEast" unique_id=1898640435]
+shape = SubResource("BoxShape3D_bench")
+
+[node name="CampfireStoneRing" type="Node3D" parent="CampfireSite" unique_id=1761531102]
+
+[node name="RingStone_00" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=31438692]
+transform = Transform3D(0.22417526, 0, 0.16806051, 0, 0.20705312, 0, -0.16806051, 0, 0.22417526, 0.730274, -0.02, -0.022301296)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("37_jtf3w")
+
+[node name="RingStone_01" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=529343893]
+transform = Transform3D(-0.19691917, 0, 0.19686152, 0, 0.21255614, 0, -0.19686152, 0, -0.19691917, 0.5646503, -0.02, 0.4166006)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("38_iwlk6")
+
+[node name="RingStone_02" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=426081819]
+transform = Transform3D(0.24477607, 0, -0.22044533, 0, 0.25026116, 0, 0.22044533, 0, 0.24477607, 0.26537383, -0.02, 0.71293247)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("39_lidav")
+
+[node name="RingStone_03" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=1940932923]
+transform = Transform3D(-0.26752818, 0, -0.035694506, 0, 0.19271953, 0, 0.035694506, 0, -0.26752818, -0.12783097, -0.02, 0.7091708)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("37_jtf3w")
+
+[node name="RingStone_04" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=1074913473]
+transform = Transform3D(-0.2367118, 0, -0.08215638, 0, 0.1837974, 0, 0.08215638, 0, -0.2367118, -0.5876949, -0.02, 0.4059374)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("38_iwlk6")
+
+[node name="RingStone_05" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=700502472]
+transform = Transform3D(-0.037063755, 0, -0.25379792, 0, 0.18256573, 0, 0.25379792, 0, -0.037063755, -0.6869685, -0.02, 0.06293158)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("39_lidav")
+
+[node name="RingStone_06" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=1710883778]
+transform = Transform3D(-0.14581104, 0, 0.200947, 0, 0.1808748, 0, -0.200947, 0, -0.14581104, -0.628804, -0.02, -0.41041905)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("37_jtf3w")
+
+[node name="RingStone_07" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=177748965]
+transform = Transform3D(0.19764742, 0, -0.18282776, 0, 0.2020295, 0, 0.18282776, 0, 0.19764742, -0.3108736, -0.02, -0.6846459)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("38_iwlk6")
+
+[node name="RingStone_08" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=2123416247]
+transform = Transform3D(0.20046534, 0, 0.1601904, 0, 0.19998425, 0, -0.1601904, 0, 0.20046534, 0.19519351, -0.02, -0.6924783)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("39_lidav")
+
+[node name="RingStone_09" type="MeshInstance3D" parent="CampfireSite/CampfireStoneRing" unique_id=1892088314]
+transform = Transform3D(-0.05805529, 0, -0.2835327, 0, 0.24579203, 0, 0.2835327, 0, -0.05805529, 0.64927906, -0.02, -0.40780702)
+material_override = ExtResource("36_m72lb")
+cast_shadow = 0
+mesh = ExtResource("37_jtf3w")
+
+[node name="EmberBed" type="MeshInstance3D" parent="CampfireSite" unique_id=388648196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = ExtResource("18_4jsa7")
+cast_shadow = 0
+mesh = ExtResource("40_qnmvu")
+
+[node name="FireLog01" type="MeshInstance3D" parent="CampfireSite" unique_id=751074170]
+transform = Transform3D(0.99395657, 0.104915604, 0.31924024, 0.20943074, 0.5354889, -0.8540863, -0.265874, 0.8140298, 0.520694, -0.16, 0.16, 0.12)
+material_override = ExtResource("41_sjgig")
+cast_shadow = 0
+mesh = ExtResource("42_dl7bg")
+
+[node name="FireLog02" type="MeshInstance3D" parent="CampfireSite" unique_id=1363470770]
+transform = Transform3D(0.8508338, -0.3136462, -0.4260608, -0.19057074, 0.5865672, -0.7956016, 0.48965758, 0.7732819, 0.43068573, 0.18, 0.16, 0.14)
+material_override = ExtResource("41_sjgig")
+cast_shadow = 0
+mesh = ExtResource("42_dl7bg")
+
+[node name="FireLog03" type="MeshInstance3D" parent="CampfireSite" unique_id=154505439]
+transform = Transform3D(-0.507948, 0.7090438, 0.37649137, 0.1309191, 0.51272076, -0.7889725, -0.79205364, -0.36996534, -0.37185562, 0.14, 0.17, -0.18)
+material_override = ExtResource("41_sjgig")
+cast_shadow = 0
+mesh = ExtResource("42_dl7bg")
+
+[node name="FireLog04" type="MeshInstance3D" parent="CampfireSite" unique_id=1795491946]
+transform = Transform3D(-0.6223776, -0.71256703, -0.43220884, -0.18081558, 0.58222675, -0.8592498, 0.8639167, -0.3914846, -0.49120808, -0.18, 0.17, -0.16)
+material_override = ExtResource("41_sjgig")
+cast_shadow = 0
+mesh = ExtResource("42_dl7bg")
+
+[node name="FireLog05" type="MeshInstance3D" parent="CampfireSite" unique_id=169516652]
+transform = Transform3D(0.5673032, 0.79910856, 0.06348186, 0.0039878883, 0.0950862, -0.87637514, -0.6727192, 0.6744508, 0.048339, 0.02, 0.11, 0.02)
+material_override = ExtResource("41_sjgig")
+cast_shadow = 0
+mesh = ExtResource("42_dl7bg")
+
+[node name="CampfireFlamesMesh" type="MeshInstance3D" parent="CampfireSite" unique_id=1982938727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+material_override = ExtResource("6_flame")
+cast_shadow = 0
+mesh = ExtResource("43_ronvs")
+
+[node name="CampfireFlamesGPU" type="GPUParticles3D" parent="CampfireSite" unique_id=2146236542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+cast_shadow = 0
+visibility_range_end = 85.0
+amount = 16
+lifetime = 0.78
+preprocess = 1.5
+randomness = 0.5
+process_material = SubResource("ParticleProcessMaterial_pm0rd")
+draw_pass_1 = SubResource("QuadMesh_iaq0k")
+
+[node name="CampfireSparksGPU" type="GPUParticles3D" parent="CampfireSite" unique_id=247616533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+cast_shadow = 0
+visibility_range_end = 70.0
+amount = 18
+lifetime = 1.9
+preprocess = 2.0
+randomness = 0.65
+process_material = SubResource("ParticleProcessMaterial_nqhmh")
+draw_pass_1 = SubResource("QuadMesh_m1coq")
+
+[node name="CampfireSmokeGPU" type="GPUParticles3D" parent="CampfireSite" unique_id=1914629596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+cast_shadow = 0
+custom_aabb = AABB(-3, -1, -3, 7, 6, 7)
+visibility_range_end = 90.0
+amount = 16
+lifetime = 3.2
+preprocess = 3.5
+randomness = 0.45
+process_material = SubResource("ParticleProcessMaterial_j3err")
+draw_pass_1 = SubResource("QuadMesh_0663v")
+
+[node name="EmberFillLight" type="OmniLight3D" parent="CampfireSite" unique_id=1443503147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+light_color = Color(1, 0.34, 0.08, 1)
+light_energy = 0.78
+omni_range = 3.4
+omni_attenuation = 1.6
+
+[node name="CampFencePerimeter" type="Node3D" parent="." unique_id=661143928]
+
+[node name="FenceNorth" type="StaticBody3D" parent="CampFencePerimeter" unique_id=525789896 instance=ExtResource("11_fence")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.8)
+collision_layer = 8
+collision_mask = 0
+
+[node name="FenceSouthWest" type="StaticBody3D" parent="CampFencePerimeter" unique_id=875119297 instance=ExtResource("11_fence")]
+transform = Transform3D(0.7071, 0, 0.7071, 0, 1, 0, -0.7071, 0, 0.7071, -5.5, 0, 5.5)
+collision_layer = 8
+collision_mask = 0
+
+[node name="FenceSouthEast" type="StaticBody3D" parent="CampFencePerimeter" unique_id=552117083 instance=ExtResource("11_fence")]
+transform = Transform3D(0.7071, 0, -0.7071, 0, 1, 0, 0.7071, 0, 0.7071, 5.5, 0, 5.5)
+collision_layer = 8
+collision_mask = 0

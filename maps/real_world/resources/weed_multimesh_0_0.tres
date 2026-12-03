@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/weed_a_mm.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(-34.646, 0.251, -42.484, 2.400, 3.000, 2.400)
+instance_count = 1
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(0.27455, 0.00000, 1.11705, -33.44583, 0.00000, 1.15029, 0.00000, 0.85146, -1.11705, 0.00000, 0.27455, -41.28441)

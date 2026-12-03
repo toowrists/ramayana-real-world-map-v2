@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/quiver_tree.res" id="1_xdn2t"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_bark_quiver.tres" id="2_3uktf"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_quiver_crown.tres" id="3_ll478"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/shadow_proxy_quiver.res" id="4_44qns"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_hd7ua"]
+height = 2.6
+radius = 0.32
+
+[node name="TreePalm" type="StaticBody3D" unique_id=1900685241]
+collision_layer = 8
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2132709150]
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 190.0
+visibility_range_end_margin = 10.0
+mesh = ExtResource("1_xdn2t")
+surface_material_override/0 = ExtResource("2_3uktf")
+surface_material_override/1 = ExtResource("3_ll478")
+
+[node name="ShadowProxy" type="MeshInstance3D" parent="." unique_id=494335934]
+cast_shadow = 3
+visibility_range_end = 82.0
+mesh = ExtResource("4_44qns")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1453371384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+shape = SubResource("CylinderShape3D_hd7ua")

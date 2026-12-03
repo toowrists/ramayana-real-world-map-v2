@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/bark_broadleaf_albedo.png" id="1_ej2su"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/bark_broadleaf_roughness.png" id="2_4kj2y"]
+
+[resource]
+albedo_color = Color(0.95, 0.92, 0.88, 1)
+albedo_texture = ExtResource("1_ej2su")
+roughness_texture = ExtResource("2_4kj2y")
+uv1_scale = Vector3(2, 2, 1)

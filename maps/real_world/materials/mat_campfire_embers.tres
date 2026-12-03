@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/real_world/shaders/campfire_embers.gdshader" id="1_8bbd4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_8bbd4")
+shader_parameter/ash_color = null
+shader_parameter/coal_dark = null
+shader_parameter/coal_hot = null
+shader_parameter/glow_intensity = 2.2

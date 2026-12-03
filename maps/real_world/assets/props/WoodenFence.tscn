@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_wood_hewn.tres" id="1_q0qkk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_post"]
+size = Vector3(0.18, 1.05, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rail"]
+size = Vector3(3.1, 0.12, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fence"]
+size = Vector3(3.2, 1.05, 0.25)
+
+[node name="WoodenFence" type="StaticBody3D" unique_id=1342495420]
+collision_layer = 8
+collision_mask = 0
+
+[node name="PostLeft" type="MeshInstance3D" parent="." unique_id=1193376160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.45, 0.52, 0)
+mesh = SubResource("BoxMesh_post")
+surface_material_override/0 = ExtResource("1_q0qkk")
+
+[node name="PostRight" type="MeshInstance3D" parent="." unique_id=646617931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 0.52, 0)
+mesh = SubResource("BoxMesh_post")
+surface_material_override/0 = ExtResource("1_q0qkk")
+
+[node name="RailTop" type="MeshInstance3D" parent="." unique_id=140163572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("BoxMesh_rail")
+surface_material_override/0 = ExtResource("1_q0qkk")
+
+[node name="RailBottom" type="MeshInstance3D" parent="." unique_id=1146147559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0)
+mesh = SubResource("BoxMesh_rail")
+surface_material_override/0 = ExtResource("1_q0qkk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2052642739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+shape = SubResource("BoxShape3D_fence")

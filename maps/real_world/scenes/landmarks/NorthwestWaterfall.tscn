@@ -1,0 +1,186 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/waterfall_cliff_art_mesh.res" id="1_cliff_mesh"]
+[ext_resource type="Shape3D" path="res://maps/real_world/meshes/waterfall_cliff_art_shape.res" id="2_cliff_shape"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_terrain_vertex.tres" id="3_vert_mat"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/waterfall_double_cascade_mesh.res" id="4_cascade_mesh"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_waterfall_flow.tres" id="5_wf_mat"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_river_water.tres" id="6_pool_mat"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_water_foam.tres" id="7_foam_mat"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/lily_pad_mesh.res" id="8_lily_mesh"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_foliage_warm.tres" id="9_lily_mat"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/rocks/RockBoulderA.tscn" id="10_rock_a"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/rocks/RockBoulderB.tscn" id="11_rock_b"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/props/RuinArch.tscn" id="12_arch"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/vegetation/TreePalm.tscn" id="13_palm"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/rocks/MossyRock07.tscn" id="14_2ek7w"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/rocks/MossyRock12.tscn" id="15_hskjd"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/vegetation/FernB.tscn" id="16_1lcjr"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/vegetation/FernC.tscn" id="17_d33p1"]
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/vegetation/MossPatch.tscn" id="18_c3rlc"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_upper_stream"]
+size = Vector3(4.2, 0.22, 16)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pool"]
+top_radius = 4.0
+bottom_radius = 4.2
+height = 0.14
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_foam"]
+top_radius = 1.85
+bottom_radius = 2.65
+height = 0.28
+radial_segments = 12
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_lotus"]
+top_radius = 0.18
+bottom_radius = 0.06
+height = 0.14
+radial_segments = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lotus"]
+albedo_color = Color(0.95, 0.56, 0.72, 1)
+roughness = 0.65
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pool_col"]
+height = 1.6
+radius = 3.85
+
+[node name="NorthwestWaterfall" type="Node3D" unique_id=1059391033]
+
+[node name="WaterfallCliff" type="StaticBody3D" parent="." unique_id=264200514]
+transform = Transform3D(0.7071, 0, 0.7071, 0, 1, 0, -0.7071, 0, 0.7071, -9.8, -0.4, -10.2)
+collision_layer = 8
+collision_mask = 0
+
+[node name="CliffMesh" type="MeshInstance3D" parent="WaterfallCliff" unique_id=1858515393]
+mesh = ExtResource("1_cliff_mesh")
+surface_material_override/0 = ExtResource("3_vert_mat")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WaterfallCliff" unique_id=957901526]
+shape = ExtResource("2_cliff_shape")
+
+[node name="CascadeSheet" type="MeshInstance3D" parent="WaterfallCliff" unique_id=1409728670]
+cast_shadow = 0
+mesh = ExtResource("4_cascade_mesh")
+surface_material_override/0 = ExtResource("5_wf_mat")
+
+[node name="UpperFeedingRiver" type="MeshInstance3D" parent="WaterfallCliff" unique_id=870697394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 13.9, -12.6)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_upper_stream")
+surface_material_override/0 = ExtResource("6_pool_mat")
+
+[node name="WaterfallPool" type="StaticBody3D" parent="." unique_id=1628639724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0.04, -7.8)
+collision_layer = 32
+collision_mask = 0
+
+[node name="PoolWater" type="MeshInstance3D" parent="WaterfallPool" unique_id=1566957520]
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_pool")
+surface_material_override/0 = ExtResource("6_pool_mat")
+
+[node name="SplashFoam" type="MeshInstance3D" parent="WaterfallPool" unique_id=1385951764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0.14, -1.35)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_foam")
+surface_material_override/0 = ExtResource("7_foam_mat")
+
+[node name="LilyPad01" type="MeshInstance3D" parent="WaterfallPool" unique_id=1523957936]
+transform = Transform3D(1.1, 0, 0.3, 0, 1, 0, -0.3, 0, 1.1, 1.4, 0.08, 0.6)
+cast_shadow = 0
+mesh = ExtResource("8_lily_mesh")
+surface_material_override/0 = ExtResource("9_lily_mat")
+
+[node name="Lotus01" type="MeshInstance3D" parent="WaterfallPool/LilyPad01" unique_id=1624734520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.08, 0.05)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_lotus")
+surface_material_override/0 = SubResource("StandardMaterial3D_lotus")
+
+[node name="LilyPad02" type="MeshInstance3D" parent="WaterfallPool" unique_id=139515201]
+transform = Transform3D(-0.8, 0, 0.6, 0, 1, 0, -0.6, 0, -0.8, 1.8, 0.08, -0.7)
+cast_shadow = 0
+mesh = ExtResource("8_lily_mesh")
+surface_material_override/0 = ExtResource("9_lily_mat")
+
+[node name="LilyPad03" type="MeshInstance3D" parent="WaterfallPool" unique_id=1420150419]
+transform = Transform3D(0.9, 0, -0.5, 0, 1, 0, 0.5, 0, 0.9, -0.4, 0.08, 1.9)
+cast_shadow = 0
+mesh = ExtResource("8_lily_mesh")
+surface_material_override/0 = ExtResource("9_lily_mat")
+
+[node name="Lotus03" type="MeshInstance3D" parent="WaterfallPool/LilyPad03" unique_id=1090667764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0.08, 0.04)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_lotus")
+surface_material_override/0 = SubResource("StandardMaterial3D_lotus")
+
+[node name="LilyPad04" type="MeshInstance3D" parent="WaterfallPool" unique_id=157198120]
+transform = Transform3D(-0.5, 0, -0.9, 0, 1, 0, 0.9, 0, -0.5, 0.6, 0.08, 2.3)
+cast_shadow = 0
+mesh = ExtResource("8_lily_mesh")
+surface_material_override/0 = ExtResource("9_lily_mat")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WaterfallPool" unique_id=822505646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("CylinderShape3D_pool_col")
+
+[node name="PoolNavObstacle" type="NavigationObstacle3D" parent="WaterfallPool" unique_id=1792880348]
+radius = 4.0
+height = 2.0
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
+[node name="PoolRockRimL" type="StaticBody3D" parent="." unique_id=462715206 instance=ExtResource("10_rock_a")]
+transform = Transform3D(0.95, 0, 0.35, 0, 0.95, 0, -0.35, 0, 0.95, -11.2, 0, -6.2)
+collision_layer = 8
+collision_mask = 0
+
+[node name="PoolRockRimR" type="StaticBody3D" parent="." unique_id=66180348 instance=ExtResource("11_rock_b")]
+transform = Transform3D(1.05, 0, -0.4, 0, 1, 0, 0.4, 0, 1.05, -5, 0, -10.8)
+collision_layer = 8
+collision_mask = 0
+
+[node name="RuinArchNorth" type="StaticBody3D" parent="." unique_id=1950217558 instance=ExtResource("12_arch")]
+transform = Transform3D(0.9397, 0, -0.342, 0, 1, 0, 0.342, 0, 0.9397, -1.2, 0, -9.6)
+collision_layer = 8
+collision_mask = 0
+
+[node name="WaterfallPalmL" type="StaticBody3D" parent="." unique_id=1902937678 instance=ExtResource("13_palm")]
+transform = Transform3D(0.95, 0, 0.3, 0, 0.95, 0, -0.3, 0, 0.95, -11.6, 0, -2.2)
+collision_layer = 8
+collision_mask = 0
+
+[node name="WaterfallDressing" type="Node3D" parent="." unique_id=1215506305]
+
+[node name="WfProp_00" type="StaticBody3D" parent="WaterfallDressing" unique_id=150395512 instance=ExtResource("14_2ek7w")]
+transform = Transform3D(0.9078692, 0, 0.62110674, 0, 1.1, 0, -0.62110674, 0, 0.9078692, -11.4, -0.05, -8.8)
+collision_layer = 8
+collision_mask = 0
+
+[node name="WfProp_01" type="StaticBody3D" parent="WaterfallDressing" unique_id=1106716080 instance=ExtResource("15_hskjd")]
+transform = Transform3D(-0.339454, 0, 0.99361503, 0, 1.05, 0, -0.99361503, 0, -0.339454, -3.6, -0.05, -9.2)
+collision_layer = 8
+collision_mask = 0
+
+[node name="WfProp_02" type="Node3D" parent="WaterfallDressing" unique_id=771177258 instance=ExtResource("16_1lcjr")]
+transform = Transform3D(1.098637, 0, 0.33984825, 0, 1.15, 0, -0.33984825, 0, 1.098637, -10.5, 0.02, -4.9)
+
+[node name="WfProp_03" type="Node3D" parent="WaterfallDressing" unique_id=1080987389 instance=ExtResource("17_d33p1")]
+transform = Transform3D(-0.6058153, 0, 1.0358514, 0, 1.2, 0, -1.0358514, 0, -0.6058153, -4.2, 0.02, -10)
+
+[node name="WfProp_04" type="Node3D" parent="WaterfallDressing" unique_id=911135846 instance=ExtResource("16_1lcjr")]
+transform = Transform3D(0.3985935, 0, 1.025243, 0, 1.1, 0, -1.025243, 0, 0.3985935, -11.7, 0.02, -7.2)
+
+[node name="WfProp_05" type="Node3D" parent="WaterfallDressing" unique_id=192701199 instance=ExtResource("18_c3rlc")]
+transform = Transform3D(1.2894853, 0, 0.5451857, 0, 1.4, 0, -0.5451857, 0, 1.2894853, -10.8, 0.03, -6.6)
+
+[node name="WfProp_06" type="Node3D" parent="WaterfallDressing" unique_id=2070694250 instance=ExtResource("18_c3rlc")]
+transform = Transform3D(-0.19326681, 0, 1.4874972, 0, 1.5, 0, -1.4874972, 0, -0.19326681, -5.2, 0.03, -10.6)
+
+[node name="WfProp_07" type="Node3D" parent="WaterfallDressing" unique_id=1785920321 instance=ExtResource("18_c3rlc")]
+transform = Transform3D(-1.1139553, 0, 0.6701518, 0, 1.3, 0, -0.6701518, 0, -1.1139553, -3.8, 0.03, -8.5)

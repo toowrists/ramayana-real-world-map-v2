@@ -1,0 +1,85 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://maps/real_world/assets/props/WoodenFence.tscn" id="1_p4g8j"]
+
+[node name="ShorelineFences" type="Node3D" unique_id=220915086]
+
+[node name="ShoreFence_00" type="StaticBody3D" parent="." unique_id=697996759 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(0.9289597, 0, 0.37018085, 0, 1, 0, -0.37018085, 0, 0.9289597, -21.870508, 1.4494214, -45.73625)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_01" type="StaticBody3D" parent="." unique_id=359746941 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(0.9484343, 0, 0.31697378, 0, 1, 0, -0.31697378, 0, 0.9484343, -18.456833, 1.3044682, -46.021404)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_02" type="StaticBody3D" parent="." unique_id=1075091141 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(0.9648642, 0, 0.2627491, 0, 1, 0, -0.2627491, 0, 0.9648642, -15.03337, 0.99431026, -46.004467)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_03" type="StaticBody3D" parent="." unique_id=108799398 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(0.9781966, 0, 0.207681, 0, 1, 0, -0.207681, 0, 0.9781966, -11.6496725, 1.3492002, -45.725857)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_04" type="StaticBody3D" parent="." unique_id=264113558 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.7322314, 0, 0.68105596, 0, 1, 0, -0.68105596, 0, -0.7322314, -37.7103, 0.35064858, 33.78659)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_05" type="StaticBody3D" parent="." unique_id=702775388 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.6705322, 0, 0.7418804, 0, 1, 0, -0.7418804, 0, -0.6705322, -40.718018, 0.5465585, 30.668406)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_06" type="StaticBody3D" parent="." unique_id=1087230735 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.60379964, 0, 0.7971361, 0, 1, 0, -0.7971361, 0, -0.60379964, -43.62733, 0.9562421, 27.53835)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_07" type="StaticBody3D" parent="." unique_id=1633634601 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.53253484, 0, 0.84640807, 0, 1, 0, -0.84640807, 0, -0.53253484, -46.449127, 1.0395536, 24.35368)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_08" type="StaticBody3D" parent="." unique_id=1226243490 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.40776044, 0, -0.9130889, 0, 1, 0, 0.9130889, 0, -0.40776044, 53.70365, 0.43005186, 19.985481)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_09" type="StaticBody3D" parent="." unique_id=943839093 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.49688005, 0, -0.86781925, 0, 1, 0, 0.86781925, 0, -0.49688005, 50.086376, 0.69598234, 23.897957)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_10" type="StaticBody3D" parent="." unique_id=1276918189 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.5810352, 0, -0.8138784, 0, 1, 0, 0.8138784, 0, -0.5810352, 45.7262, 1.1200359, 27.20362)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_11" type="StaticBody3D" parent="." unique_id=1029437160 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.6593846, 0, -0.7518058, 0, 1, 0, 0.7518058, 0, -0.6593846, 40.912395, 0.71162266, 29.902456)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_12" type="StaticBody3D" parent="." unique_id=156570263 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.924606, 0, -0.38092482, 0, 1, 0, 0.38092482, 0, -0.924606, 19.418653, 0.4475587, 39.278538)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_13" type="StaticBody3D" parent="." unique_id=638667386 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.94792825, 0, -0.31848395, 0, 1, 0, 0.31848395, 0, -0.94792825, 16.468615, 0.47396696, 40.847343)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_14" type="StaticBody3D" parent="." unique_id=1694731855 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.9670391, 0, -0.25462788, 0, 1, 0, 0.25462788, 0, -0.9670391, 13.419895, 0.73507476, 42.472298)
+collision_layer = 8
+collision_mask = 0
+
+[node name="ShoreFence_15" type="StaticBody3D" parent="." unique_id=1871379100 instance=ExtResource("1_p4g8j")]
+transform = Transform3D(-0.98185354, 0, -0.18964079, 0, 1, 0, 0.18964079, 0, -0.98185354, 10.217994, 0.85554415, 44.08585)
+collision_layer = 8
+collision_mask = 0

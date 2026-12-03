@@ -1,0 +1,440 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_rock_mossy_b.tres" id="2_odjww"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_09.res" id="3_1aes2"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_water_foam.tres" id="4_1aes2"]
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_rock_mossy_a.tres" id="4_hr38c"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_a_mm_1_1.tres" id="5_b7fcq"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_a_mm_0_1.tres" id="6_n5l4o"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_a_mm_0_0.tres" id="7_83dro"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_a_mm_1_0.tres" id="8_rvlow"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_b_mm_1_1.tres" id="9_fmhyw"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_b_mm_0_1.tres" id="10_8arqc"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_b_mm_0_0.tres" id="11_3gjju"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_rocks_b_mm_1_0.tres" id="12_e0pdh"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_0_2.tres" id="13_kbawt"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_2_0.tres" id="14_1t4en"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_1_0.tres" id="15_jr25l"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_1_2.tres" id="16_gin2w"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_0_0.tres" id="17_r1w5i"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_2_1.tres" id="18_2psi4"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_0_1.tres" id="19_02dfy"]
+[ext_resource type="MultiMesh" path="res://maps/real_world/resources/river_shore_stones_mm_2_2.tres" id="20_lqp0e"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a7uxc"]
+top_radius = 1.998756
+bottom_radius = 2.448756
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_chvxe"]
+top_radius = 1.9896545
+bottom_radius = 2.4396546
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kti2h"]
+top_radius = 1.6728153
+bottom_radius = 2.1228154
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_q2fma"]
+top_radius = 1.7096807
+bottom_radius = 2.1596806
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_irbos"]
+top_radius = 1.429944
+bottom_radius = 1.8799441
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pli0h"]
+top_radius = 1.4982617
+bottom_radius = 1.9482617
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_t0gg5"]
+top_radius = 2.0261261
+bottom_radius = 2.4761262
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_x0c6v"]
+top_radius = 1.9662133
+bottom_radius = 2.4162133
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_22j7a"]
+top_radius = 2.2427108
+bottom_radius = 2.6927109
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cbci4"]
+top_radius = 1.7955413
+bottom_radius = 2.2455413
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b7fcq"]
+top_radius = 1.7723368
+bottom_radius = 2.2223368
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n5l4o"]
+top_radius = 1.5917634
+bottom_radius = 2.0417633
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_83dro"]
+top_radius = 2.1123192
+bottom_radius = 2.5623193
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rvlow"]
+top_radius = 1.9012947
+bottom_radius = 2.3512948
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fmhyw"]
+top_radius = 1.8051915
+bottom_radius = 2.2551916
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8arqc"]
+top_radius = 2.1972828
+bottom_radius = 2.6472828
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3gjju"]
+top_radius = 2.1402035
+bottom_radius = 2.5902035
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_e0pdh"]
+top_radius = 2.1677756
+bottom_radius = 2.6177757
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kbawt"]
+top_radius = 2.0327413
+bottom_radius = 2.4827414
+height = 0.14
+radial_segments = 7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1t4en"]
+top_radius = 1.5606083
+bottom_radius = 2.0106082
+height = 0.14
+radial_segments = 7
+
+[node name="RiverbankDetails" type="Node3D" unique_id=1900919242]
+
+[node name="RiverRapidFoam_00_0" type="MeshInstance3D" parent="." unique_id=1751445713]
+transform = Transform3D(-0.8667929, 0, 0.49866828, 0, 1, 0, -0.49866828, 0, -0.8667929, 64.06452, -0.32, 11.514444)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_a7uxc")
+
+[node name="RiverRapidFoam_00_1" type="MeshInstance3D" parent="." unique_id=1822028620]
+transform = Transform3D(-0.29530764, 0, -0.9554022, 0, 1, 0, 0.9554022, 0, -0.29530764, 70.19618, -0.32, 12.212751)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_chvxe")
+
+[node name="RiverRapidRock_00_1" type="MeshInstance3D" parent="." unique_id=302112566]
+transform = Transform3D(1.2855903, 0, 0.30319932, 0, 1.1227313, 0, -0.30319932, 0, 1.2855903, 70.48895, -0.5, 12.27822)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_00_2" type="MeshInstance3D" parent="." unique_id=786614249]
+transform = Transform3D(0.97059095, 0, -0.24073483, 0, 1, 0, 0.24073483, 0, 0.97059095, 76.13589, -0.32, 13.769434)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kti2h")
+
+[node name="RiverRapidFoam_00_3" type="MeshInstance3D" parent="." unique_id=343026675]
+transform = Transform3D(-0.73482436, 0, 0.67825747, 0, 1, 0, -0.67825747, 0, -0.73482436, 82.05043, -0.32, 15.438696)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_q2fma")
+
+[node name="RiverRapidRock_00_3" type="MeshInstance3D" parent="." unique_id=1234757741]
+transform = Transform3D(0.483001, 0, 1.3646499, 0, 1.230464, 0, -1.3646499, 0, 0.483001, 82.3432, -0.5, 15.504165)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_00_4" type="MeshInstance3D" parent="." unique_id=1974342354]
+transform = Transform3D(0.5898035, 0, -0.8075468, 0, 1, 0, 0.8075468, 0, 0.5898035, 88.24785, -0.32, 15.842931)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_irbos")
+
+[node name="RiverRapidFoam_01_0" type="MeshInstance3D" parent="." unique_id=1261317141]
+transform = Transform3D(0.46907917, 0, 0.8831561, 0, 1, 0, -0.8831561, 0, 0.46907917, 59.62254, -0.32, -20.434597)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_pli0h")
+
+[node name="RiverRapidFoam_01_1" type="MeshInstance3D" parent="." unique_id=827146541]
+transform = Transform3D(0.04478192, 0, 0.9989968, 0, 1, 0, -0.9989968, 0, 0.04478192, 61.476154, -0.32, -20.54965)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_t0gg5")
+
+[node name="RiverRapidRock_01_1" type="MeshInstance3D" parent="." unique_id=1654290037]
+transform = Transform3D(-1.001931, 0, 0.06423771, 0, 0.8533899, 0, -0.06423771, 0, -1.001931, 61.754753, -0.5, -20.660927)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_01_2" type="MeshInstance3D" parent="." unique_id=76718741]
+transform = Transform3D(0.50068235, 0, -0.8656311, 0, 1, 0, 0.8656311, 0, 0.50068235, 63.44834, -0.32, -20.367842)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_x0c6v")
+
+[node name="RiverRapidFoam_01_3" type="MeshInstance3D" parent="." unique_id=287113572]
+transform = Transform3D(-0.8958756, 0, 0.444305, 0, 1, 0, -0.444305, 0, -0.8958756, 65.22695, -0.32, -20.6707)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_22j7a")
+
+[node name="RiverRapidRock_01_3" type="MeshInstance3D" parent="." unique_id=191990529]
+transform = Transform3D(-0.7463359, 0, 0.48489228, 0, 0.75651807, 0, -0.48489228, 0, -0.7463359, 65.505554, -0.5, -20.781977)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_01_4" type="MeshInstance3D" parent="." unique_id=1328028043]
+transform = Transform3D(0.88051033, 0, -0.47402698, 0, 1, 0, 0.47402698, 0, 0.88051033, 66.90711, -0.32, -21.220032)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_cbci4")
+
+[node name="RiverRapidFoam_02_0" type="MeshInstance3D" parent="." unique_id=1437313185]
+transform = Transform3D(-0.48835513, 0, -0.87264496, 0, 1, 0, 0.87264496, 0, -0.48835513, -60.34829, -0.32, 11.89004)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_b7fcq")
+
+[node name="RiverRapidFoam_02_1" type="MeshInstance3D" parent="." unique_id=1034690450]
+transform = Transform3D(0.8161173, 0, -0.5778863, 0, 1, 0, 0.5778863, 0, 0.8161173, -64.20996, -0.32, 12.309511)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_n5l4o")
+
+[node name="RiverRapidRock_02_1" type="MeshInstance3D" parent="." unique_id=1191291270]
+transform = Transform3D(-0.29441664, 0, 1.0183679, 0, 0.9010619, 0, -1.0183679, 0, -0.29441664, -64.50063, -0.5, 12.383733)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_02_2" type="MeshInstance3D" parent="." unique_id=1597519555]
+transform = Transform3D(-0.076006934, 0, -0.99710727, 0, 1, 0, 0.99710727, 0, -0.076006934, -67.73719, -0.32, 14.038784)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_83dro")
+
+[node name="RiverRapidFoam_02_3" type="MeshInstance3D" parent="." unique_id=885295791]
+transform = Transform3D(0.69752973, 0, 0.71655583, 0, 1, 0, -0.71655583, 0, 0.69752973, -71.14064, -0.32, 16.252821)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_rvlow")
+
+[node name="RiverRapidRock_02_3" type="MeshInstance3D" parent="." unique_id=1266098341]
+transform = Transform3D(-0.97756666, 0, 0.9521103, 0, 1.1599154, 0, -0.9521103, 0, -0.97756666, -71.43131, -0.5, 16.327042)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_02_4" type="MeshInstance3D" parent="." unique_id=1108821641]
+transform = Transform3D(0.98249555, 0, -0.186286, 0, 1, 0, 0.186286, 0, 0.98249555, -74.884575, -0.32, 17.13338)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_fmhyw")
+
+[node name="RiverRapidFoam_03_0" type="MeshInstance3D" parent="." unique_id=867821419]
+transform = Transform3D(-0.6695264, 0, -0.74278826, 0, 1, 0, 0.74278826, 0, -0.6695264, -56.043095, -0.32, -19.639454)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_8arqc")
+
+[node name="RiverRapidFoam_03_1" type="MeshInstance3D" parent="." unique_id=427958069]
+transform = Transform3D(-0.94127744, 0, 0.33763406, 0, 1, 0, -0.33763406, 0, -0.94127744, -60.9809, -0.32, -20.522749)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_3gjju")
+
+[node name="RiverRapidRock_03_1" type="MeshInstance3D" parent="." unique_id=1689205765]
+transform = Transform3D(0.092014715, 0, 0.9087497, 0, 0.77638686, 0, -0.9087497, 0, 0.092014715, -61.2595, -0.5, -20.634026)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_03_2" type="MeshInstance3D" parent="." unique_id=447676728]
+transform = Transform3D(0.998049, 0, -0.062435348, 0, 1, 0, 0.062435348, 0, 0.998049, -65.49172, -0.32, -22.475054)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_e0pdh")
+
+[node name="RiverRapidFoam_03_3" type="MeshInstance3D" parent="." unique_id=1013630348]
+transform = Transform3D(-0.7123607, 0, 0.7018136, 0, 1, 0, -0.7018136, 0, -0.7123607, -70.820946, -0.32, -22.378374)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_kbawt")
+
+[node name="RiverRapidRock_03_3" type="MeshInstance3D" parent="." unique_id=706770273]
+transform = Transform3D(-0.6513107, 0, 1.142665, 0, 1.1179645, 0, -1.142665, 0, -0.6513107, -71.09955, -0.5, -22.48965)
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+mesh = ExtResource("3_1aes2")
+
+[node name="RiverRapidFoam_03_4" type="MeshInstance3D" parent="." unique_id=222555198]
+transform = Transform3D(-0.8709293, 0, -0.49140832, 0, 1, 0, 0.49140832, 0, -0.8709293, -75.00893, -0.32, -25.138956)
+material_override = ExtResource("4_1aes2")
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_1t4en")
+
+[node name="RiverbankRocksA_1_0" type="MultiMeshInstance3D" parent="." unique_id=482346811]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("8_rvlow")
+
+[node name="RiverbankRocksA_0_1" type="MultiMeshInstance3D" parent="." unique_id=2058144055]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("6_n5l4o")
+
+[node name="RiverbankRocksA_0_0" type="MultiMeshInstance3D" parent="." unique_id=1131001241]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("7_83dro")
+
+[node name="RiverbankRocksA_1_1" type="MultiMeshInstance3D" parent="." unique_id=1641214010]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("5_b7fcq")
+
+[node name="RiverbankRocksB_1_1" type="MultiMeshInstance3D" parent="." unique_id=1129188206]
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("9_fmhyw")
+
+[node name="RiverbankRocksB_0_1" type="MultiMeshInstance3D" parent="." unique_id=96987145]
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("10_8arqc")
+
+[node name="RiverbankRocksB_0_0" type="MultiMeshInstance3D" parent="." unique_id=877968495]
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("11_3gjju")
+
+[node name="RiverbankRocksB_1_0" type="MultiMeshInstance3D" parent="." unique_id=1596059687]
+material_override = ExtResource("2_odjww")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 165.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("12_e0pdh")
+
+[node name="ShorelineStones_2_0" type="MultiMeshInstance3D" parent="." unique_id=101123037]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("14_1t4en")
+
+[node name="ShorelineStones_0_1" type="MultiMeshInstance3D" parent="." unique_id=1392687650]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("19_02dfy")
+
+[node name="ShorelineStones_1_2" type="MultiMeshInstance3D" parent="." unique_id=1976179550]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("16_gin2w")
+
+[node name="ShorelineStones_0_2" type="MultiMeshInstance3D" parent="." unique_id=814331170]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("13_kbawt")
+
+[node name="ShorelineStones_2_1" type="MultiMeshInstance3D" parent="." unique_id=284527432]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("18_2psi4")
+
+[node name="ShorelineStones_2_2" type="MultiMeshInstance3D" parent="." unique_id=293773562]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("20_lqp0e")
+
+[node name="ShorelineStones_1_0" type="MultiMeshInstance3D" parent="." unique_id=404722379]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("15_jr25l")
+
+[node name="ShorelineStones_0_0" type="MultiMeshInstance3D" parent="." unique_id=467802673]
+material_override = ExtResource("4_hr38c")
+cast_shadow = 0
+lod_bias = 0.45
+visibility_range_end = 52.0
+visibility_range_end_margin = 8.0
+multimesh = ExtResource("17_r1w5i")

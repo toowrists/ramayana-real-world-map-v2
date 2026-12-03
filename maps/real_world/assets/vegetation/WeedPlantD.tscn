@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://maps/real_world/materials/mat_pbr_weed.tres" id="1_r0e52"]
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/weed_d.res" id="2_t6lts"]
+
+[node name="WeedPlantD" type="Node3D" unique_id=1915372058]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=67616092]
+material_override = ExtResource("1_r0e52")
+cast_shadow = 0
+lod_bias = 0.65
+visibility_range_end = 38.0
+visibility_range_end_margin = 6.0
+mesh = ExtResource("2_t6lts")

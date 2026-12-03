@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/rock_boulder_mm_b.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(44.962, -0.300, -25.941, 7.679, 3.396, 5.420)
+instance_count = 2
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(0.19936, 0.17479, -1.33895, 51.44063, 0.00000, 1.14159, 0.14902, 0.29955, 1.35031, -0.02581, 0.19768, -21.72065, 0.70806, 0.09145, -0.72028, 46.16169, 0.00000, 0.97794, 0.12416, 0.69574, 0.72607, -0.08918, 0.70242, -24.74072)

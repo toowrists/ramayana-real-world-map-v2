@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/real_world/shaders/pbr_mossy_stone.gdshader" id="1_db5uc"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/moss_velvet_albedo.png" id="2_5kjmf"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/moss_velvet_normal.png" id="3_ncapu"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/rock_granite_albedo.png" id="4_w0i2s"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/rock_granite_ao.png" id="5_gv4e0"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/rock_granite_normal.png" id="6_1sn4p"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/rock_granite_roughness.png" id="7_kjh3v"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_db5uc")
+shader_parameter/stone_albedo = ExtResource("4_w0i2s")
+shader_parameter/stone_normal = ExtResource("6_1sn4p")
+shader_parameter/stone_roughness = ExtResource("7_kjh3v")
+shader_parameter/stone_ao = ExtResource("5_gv4e0")
+shader_parameter/moss_albedo = ExtResource("2_5kjmf")
+shader_parameter/moss_normal = ExtResource("3_ncapu")
+shader_parameter/stone_tint = Color(1.02, 0.99, 0.94, 1)
+shader_parameter/moss_tint = Color(0.82, 0.92, 0.76, 1)
+shader_parameter/uv_scale = 2.5
+shader_parameter/moss_uv_scale = 2.5
+shader_parameter/moss_strength = 0.72
+shader_parameter/moss_threshold = 0.44
+shader_parameter/normal_depth = 1.15
+shader_parameter/use_vertex_color = 0.0
+shader_parameter/use_triplanar = null

@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_albedo.png" id="1_tfc33"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_ao.png" id="2_15poh"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_normal.png" id="3_xrm8o"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/temple_stone_roughness.png" id="4_3f0m7"]
+
+[resource]
+albedo_color = Color(0.76, 0.74, 0.7, 1)
+albedo_texture = ExtResource("1_tfc33")
+roughness = 0.94
+roughness_texture = ExtResource("4_3f0m7")
+normal_enabled = true
+normal_scale = 1.2
+normal_texture = ExtResource("3_xrm8o")
+ao_enabled = true
+ao_light_affect = 0.42
+ao_texture = ExtResource("2_15poh")
+uv1_scale = Vector3(1.6, 1.6, 1)

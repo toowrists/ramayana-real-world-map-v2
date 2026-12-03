@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/bush_glb_mm.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(44.081, 0.196, -32.411, 3.542, 3.029, 5.705)
+instance_count = 3
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(0.27463, 0.00000, 1.03135, 46.26117, 0.00000, 1.02144, 0.00000, 0.81887, -1.03135, 0.00000, 0.27463, -27.90567, 0.83928, 0.00000, 0.46587, 46.42339, 0.00000, 0.93364, 0.00000, 0.79594, -0.46587, 0.00000, 0.83928, -29.33267, 0.47145, 0.00000, -1.17621, 45.28139, 0.00000, 1.11963, 0.00000, 0.82482, 1.17621, 0.00000, 0.47145, -31.21105)

@@ -1,0 +1,10 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/real_world/meshes/imported/small_stone_mm.res" id="1_mesh"]
+
+[resource]
+transform_format = 1
+custom_aabb = AABB(-33.457, -0.330, -45.815, 2.466, 3.257, 3.292)
+instance_count = 2
+mesh = ExtResource("1_mesh")
+buffer = PackedFloat32Array(0.48343, -0.03227, -0.14834, -32.25663, 0.00000, 0.38116, -0.08292, 0.52730, 0.16231, 0.10987, 0.50507, -43.72285, 0.65985, -0.01733, -0.10091, -32.19032, 0.00000, 0.43154, -0.07412, 0.27016, 0.09325, 0.10173, 0.59228, -44.61506)

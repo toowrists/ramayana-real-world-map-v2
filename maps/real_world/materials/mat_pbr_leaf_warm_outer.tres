@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/leaf_broadleaf_albedo.png" id="1_cyxbd"]
+[ext_resource type="Texture2D" path="res://maps/real_world/textures/leaf_broadleaf_roughness.png" id="2_n562e"]
+
+[resource]
+cull_mode = 2
+albedo_color = Color(0.96, 0.88, 0.66, 1)
+albedo_texture = ExtResource("1_cyxbd")
+roughness = 0.9
+roughness_texture = ExtResource("2_n562e")
